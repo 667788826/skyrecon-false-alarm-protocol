@@ -1,0 +1,3 @@
+﻿run,n_frames,FPFR,FP_per_frame
+v4_yolo11n_s0,300,0.0967,0.110
+v4nobg_yolo11n_s0,300,0.5433,0.637
