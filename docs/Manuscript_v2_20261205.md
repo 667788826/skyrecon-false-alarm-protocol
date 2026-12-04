@@ -509,9 +509,9 @@ subjects.
 
 **Data Availability Statement:** The training and evaluation code, the model configuration
 files, the raw result tables for all 24 runs, the split manifests, and the YOLO-format
-annotations are openly available: code at <https://github.com/USER/REPO>, and the
-annotation/manifest archive at <https://doi.org/10.5281/zenodo.XXXXXXX> (DOI:
-10.5281/zenodo.XXXXXXX), both released under licences permitting reuse with attribution.
+annotations are openly available: code at <https://github.com/667788826/skyrecon-false-alarm-protocol>, and the
+annotation/manifest archive at <https://doi.org/10.5281/zenodo.24838416> (DOI:
+10.5281/zenodo.24838416), both released under licences permitting reuse with attribution.
 The raw field imagery cannot be released publicly because it was captured under a scenic-area
 site permit covering identifiable third-party property; de-identified image crops with their
 annotations are available from the corresponding author (125321979@qq.com) under a data-use

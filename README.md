@@ -86,8 +86,8 @@ command resumes instead of repeating work.
 
 ## Data
 
-- **Annotations, split manifests and dataset card**: Zenodo, DOI `10.5281/zenodo.XXXXXXX`
-  (to be inserted at publication).
+- **Annotations, split manifests and dataset card**: Zenodo, DOI
+  [`10.5281/zenodo.24838416`](https://doi.org/10.5281/zenodo.24838416).
 - **Raw imagery**: not publicly releasable (site permit; third-party property). De-identified
   crops and their annotations are available from the corresponding author under a data-use
   agreement for non-commercial research.
